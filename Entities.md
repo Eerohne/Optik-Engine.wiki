@@ -1,0 +1,2 @@
+# What's an Entity?
+An entity is an object that exist inside the level world. Basically, anything that isn't a static wall is an entity, whether you can see it or not. It runs custom game logic and gets updated every frame
